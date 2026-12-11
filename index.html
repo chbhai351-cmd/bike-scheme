@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rs. 1 / Rs. 2 Bike Lucky Draw Scheme</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f3f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px;
+        }
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 25px;
+            border: 1px solid #e1e8ed;
+        }
+        .header {
+            background: linear-gradient(135deg, #00a859, #008748);
+            color: white;
+            padding: 18px 15px;
+            position: relative;
+        }
+        .header h2 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .badge-top {
+            background: #ffcc00;
+            color: #222;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+        .bike-banner {
+            position: relative;
+            background: #f8fafc;
+            border-bottom: 1px solid #edf2f7;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .bike-img {
+            width: 90%;
+            max-height: 180px;
+            object-fit: contain;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .bike-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: #1a202c;
+            margin: 0;
+        }
+        .bike-sub {
+            font-size: 13px;
+            color: #4a5568;
+            margin: 4px 0 0;
+            font-weight: 500;
+        }
+        .payment-box {
+            padding: 15px 22px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 6px;
+            margin-top: 12px;
+        }
+        select, input {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: #f8fafc;
+        }
+        input:focus, select:focus {
+            border-color: #00a859;
+            outline: none;
+            background-color: #fff;
+            box-shadow: 0 0 0 3px rgba(0, 168, 89, 0.15);
+        }
+        .account-highlight {
+            background: #fffcf0;
+            border: 1px dashed #e2b314;
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 10px;
+            font-size: 13px;
+            color: #334155;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .account-number {
+            font-size: 17px;
+            font-weight: 800;
+            color: #111827;
+            letter-spacing: 0.5px;
+        }
+        .btn-submit {
+            width: calc(100% - 44px);
+            margin: 15px 22px 0;
+            padding: 14px;
+            background-color: #00a859;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 168, 89, 0.2);
+            transition: all 0.3s ease;
+        }
+        .btn-submit:hover {
+            background-color: #008f4c;
+        }
+        /* Silver Button State */
+        .btn-silver {
+            background: linear-gradient(135deg, #c0c5ca, #a0a5aa) !important;
+            color: #ffffff !important;
+            border: 1px solid #90959a !important;
+            box-shadow: none !important;
+            cursor: not-allowed !important;
+        }
+        .message-box {
+            display: none;
+            margin: 15px 22px 0;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+        }
+        .success {
+            background-color: #ecfdf5;
+            color: #065f46;
+            border: 1px solid #10b981;
+        }
+        .error {
+            background-color: #fef2f2;
+            color: #991b1b;
+            border: 1px solid #ef4444;
+        }
+        .instruction-footer {
+            font-size: 11px;
+            color: #718096;
+            margin: 12px 22px 0;
+            padding: 8px;
+            background-color: #f7fafc;
+            border-radius: 8px;
+            border: 1px solid #edf2f7;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <span class="badge-top">★ Mega Lucky Draw Offer</span>
+        <h2>Rs. 1 / Rs. 2 Bike Lucky Draw Scheme</h2>
+    </div>
+
+    <div class="bike-banner">
+        <!-- AGAR IMAGE SAVE KI HY TOH YE CHALAY GI, WARNA DEFAULT PHOTO LOAD HOGI -->
+        <img src="bike.jpg" alt="Honda 70 CC Bike" class="bike-img" onerror="this.src='https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80';">
+        <div class="bike-title">Honda 70 CC Bike</div>
+        <div class="bike-sub">Win a Brand New Bike for just Rs. 1 or Rs. 2!</div>
+    </div>
+
+    <div class="payment-box">
+        <label for="wallet">Select Your Payment App:</label>
+        <select id="wallet" onchange="updateWalletInfo()">
+            <option value="Easypaisa">Easypaisa</option>
+            <option value="JazzCash">JazzCash</option>
+        </select>
+
+        <div class="account-highlight">
+            <span>Send <strong>Rs. 1 or Rs. 2</strong> via <span id="selectedWallet" style="font-weight:bold; color:#00a859;">Easypaisa</span> to:</span>
+            <span class="account-number">03127496330</span>
+            <span style="font-size: 11px; color:#718096;">(Only entries sent to this number will be approved)</span>
+        </div>
+
+        <label for="senderNumber">Your Mobile Account Number (11 Digits):</label>
+        <input type="text" id="senderNumber" maxlength="11" placeholder="e.g. 03001234567" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+
+        <label for="tid">Transaction ID (TID from SMS):</label>
+        <input type="text" id="tid" maxlength="15" placeholder="Enter 8 to 15 digit TID" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+    </div>
+
+    <button id="enterBtn" class="btn-submit" onclick="enterScheme()">Confirm & Enter for Rs. 1 / Rs. 2</button>
+
+    <div id="statusMessage" class="message-box"></div>
+
+    <div class="instruction-footer">
+        After sending money to <strong>03127496330</strong>, enter your mobile number & TID from SMS to confirm entry!
+    </div>
+</div>
+
+<script>
+    function updateWalletInfo() {
+        const wallet = document.getElementById("wallet").value;
+        document.getElementById("selectedWallet").innerText = wallet;
+    }
+
+    function enterScheme() {
+        const number = document.getElementById("senderNumber").value.trim();
+        const tid = document.getElementById("tid").value.trim();
+        const btn = document.getElementById("enterBtn");
+        const msgBox = document.getElementById("statusMessage");
+
+        // Validate Pakistani 11-digit mobile number
+        if (!/^03[0-9]{9}$/.test(number)) {
+            msgBox.className = "message-box error";
+            msgBox.style.display = "block";
+            msgBox.innerText = "Please enter a valid 11-digit mobile number starting with 03.";
+            return;
+        }
+
+        // Validate Transaction ID (minimum 8 digits)
+        if (tid.length < 8) {
+            msgBox.className = "message-box error";
+            msgBox.style.display = "block";
+            msgBox.innerText = "Please enter a valid Transaction ID (minimum 8 digits).";
+            return;
+        }
+
+        // Turn button into Silver & Disable
+        btn.classList.add("btn-silver");
+        btn.innerText = "Purchased / Entered";
+        btn.disabled = true;
+
+        // Display English confirmation message
+        msgBox.className = "message-box success";
+        msgBox.style.display = "block";
+        msgBox.innerHTML = "<strong>Congratulations!</strong><br>You have successfully entered the Honda 70 CC Bike lucky draw with number " + number + " (TID: " + tid + ").";
+    }
+</script>
+
+</body>
+</html>
